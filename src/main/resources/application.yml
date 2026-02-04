@@ -1,6 +1,10 @@
 spring:
   application:
     name: aws-deploy
-    springdoc:
-      swagger-ui:
-        path: /swagger-ui-custom.html
+  springdoc:
+    swagger-ui:
+      path: /swagger-ui-custom.html
+
+server:
+  port: 8080
+  forward-headers-strategy: framework
